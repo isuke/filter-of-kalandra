@@ -3,21 +3,6 @@
   "version": "0.9.22",
   "license": "MIT",
   "private": false,
-  "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint:es": "vue-cli-service lint --no-fix",
-    "lint:es:fix": "vue-cli-service lint",
-    "lint:style": "stylelint 'src/**/*.{css,scss,vue}'",
-    "lint:style:fix": "stylelint --fix 'src/**/*.{css,scss,vue}'",
-    "lint": "pnpm run lint:es; pnpm run lint:style",
-    "lint:fix": "pnpm run lint:es:fix; pnpm run lint:style:fix",
-    "prettier": "prettier --write --loglevel=warn '**/*.{js,ts,json,html,vue}'",
-    "format": "pnpm run --silent prettier; pnpm run --silent lint:fix",
-    "preview": "netlify deploy --build --context=deploy-preview",
-    "predeploy": "pnpm run build",
-    "deploy": "netlify deploy --prod"
-  },
   "dependencies": {
     "advanced-poe-filter": "0.9.21",
     "advanced-poe-filter-parser": "0.9.12",
