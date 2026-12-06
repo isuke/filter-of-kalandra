@@ -1,0 +1,7 @@
+allowBuilds:
+  core-js: false
+  esbuild: true
+  netlify-cli: true
+  protobufjs: true
+  unix-dgram: true
+  yorkie: false

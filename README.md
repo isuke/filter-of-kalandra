@@ -6,24 +6,27 @@
 
 ### setup
 
+Node.js and pnpm versions are managed by [mise](https://mise.jdx.dev/).
+
 ```sh
-$ npm install
+$ mise install
+$ pnpm install
 ```
 
 ### Compiles and hot-reloads for development
 
 ```sh
-npm run serve
+pnpm run serve
 ```
 
 ### Compiles and minifies for production
 
 ```sh
-npm run build
+pnpm run build
 ```
 
 ### Lints and fixes files
 
 ```sh
-npm run lint
+pnpm run lint
 ```
