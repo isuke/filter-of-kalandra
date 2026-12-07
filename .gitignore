@@ -20,3 +20,7 @@ npm-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Netlify
+.netlify/*
+!.netlify/state.json
