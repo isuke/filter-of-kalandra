@@ -1,6 +1,6 @@
 {
   "name": "filter-of-kalandra",
-  "version": "0.9.22",
+  "version": "1.0.0",
   "license": "MIT",
   "private": false,
   "dependencies": {

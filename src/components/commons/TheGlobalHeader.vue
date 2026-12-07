@@ -126,12 +126,6 @@ const exportAll = () => {
 
     > .title {
       @include text-no-break;
-
-      &::after {
-        font-size: var(--ft-size-m);
-        font-style: italic;
-        content: "(β)";
-      }
     }
   }
 

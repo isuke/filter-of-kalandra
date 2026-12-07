@@ -120,12 +120,6 @@ const version = process.env.VUE_APP_VERSION
 
     > .title {
       font-size: var(--ft-size-xxl);
-
-      &::after {
-        font-size: var(--ft-size-xl);
-        font-style: italic;
-        content: "(β)";
-      }
     }
 
     > .version {
