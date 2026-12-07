@@ -6,3 +6,6 @@ allowBuilds:
   protobufjs: true
   unix-dgram: true
   yorkie: false
+minimumReleaseAgeExclude:
+  - advanced-poe-filter-parser@1.0.1
+  - advanced-poe-filter@1.0.1
