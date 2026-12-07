@@ -47,9 +47,9 @@ run = [{ task = "prettier" }, { task = "lint:fix" }]
 
 [tasks.preview]
 description = "Deploy a preview to Netlify"
-run = "netlify deploy --build --context=deploy-preview"
+run = "netlify deploy --context=deploy-preview"
 
 [tasks.deploy]
 description = "Deploy to Netlify production"
 depends = ["build"]
-run = "netlify deploy --prod"
+run = "netlify deploy --prod --no-build"
