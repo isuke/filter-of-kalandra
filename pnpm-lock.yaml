@@ -43,16 +43,16 @@ importers:
         version: 2.0.12
       vue:
         specifier: 3.5.47
-        version: 3.5.47(typescript@5.9.3)
+        version: 3.5.47(typescript@6.0.3)
       vue-gtag:
         specifier: 2.1.2
-        version: 2.1.2(vue@3.5.47(typescript@5.9.3))
+        version: 2.1.2(vue@3.5.47(typescript@6.0.3))
       vue-router:
         specifier: 5.6.1
-        version: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.1)(rollup@2.79.1)(vue@3.5.47(typescript@5.9.3))(webpack@5.88.2(esbuild@0.28.1))
+        version: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.1)(rollup@2.79.1)(vue@3.5.47(typescript@6.0.3))(webpack@5.88.2(esbuild@0.28.1))
       vuex:
         specifier: 4.1.0
-        version: 4.1.0(vue@3.5.47(typescript@5.9.3))
+        version: 4.1.0(vue@3.5.47(typescript@6.0.3))
     devDependencies:
       '@eslint/js':
         specifier: 10.0.1
@@ -71,25 +71,25 @@ importers:
         version: 1.18.8
       '@vue/cli-plugin-babel':
         specifier: ~5.0.9
-        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))(core-js@3.51.0)(esbuild@0.28.1)(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))
+        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))(core-js@3.51.0)(esbuild@0.28.1)(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))
       '@vue/cli-plugin-pwa':
         specifier: ~5.0.9
-        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(supports-color@11.0.0)
+        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(supports-color@11.0.0)
       '@vue/cli-plugin-router':
         specifier: ~5.0.9
-        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))
+        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))
       '@vue/cli-plugin-typescript':
         specifier: ~5.0.9
-        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
+        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       '@vue/cli-plugin-vuex':
         specifier: ~5.0.9
-        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))
+        version: 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))
       '@vue/cli-service':
         specifier: ~5.0.9
-        version: 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)
+        version: 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)
       '@vue/eslint-config-typescript':
         specifier: 14.9.0
-        version: 14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+        version: 14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       '@vue/preload-webpack-plugin':
         specifier: 2.0.0
         version: 2.0.0(html-webpack-plugin@5.5.3(webpack@5.88.2(esbuild@0.28.1)))(webpack@5.88.2(esbuild@0.28.1))
@@ -101,13 +101,13 @@ importers:
         version: 10.1.9(eslint@10.16.0(supports-color@11.0.0))
       eslint-import-resolver-typescript:
         specifier: 4.4.6
-        version: 4.4.6(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
+        version: 4.4.6(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
       eslint-plugin-import-x:
         specifier: 4.19.0
-        version: 4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
+        version: 4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
       eslint-plugin-vue:
         specifier: 10.13.0
-        version: 10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))
+        version: 10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))
       globals:
         specifier: 17.15.0
         version: 17.15.0
@@ -154,8 +154,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       typescript:
-        specifier: 5.9.3
-        version: 5.9.3
+        specifier: 6.0.3
+        version: 6.0.3
       vue-eslint-parser:
         specifier: 10.5.1
         version: 10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
@@ -7753,6 +7753,11 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
   ufo@1.6.4:
     resolution: {integrity: sha512-JFNbkD1Svwe0KvGi8GOeLcP4kAWQ609twvCdcHxq1oSL8svv39ZuSvajcD8B+5D0eL4+s1Is2D/O6KN3qcTeRA==}
 
@@ -10541,32 +10546,32 @@ snapshots:
     dependencies:
       '@types/node': 20.5.8
 
-  '@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)':
+  '@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       '@typescript-eslint/scope-manager': 8.74.0
-      '@typescript-eslint/type-utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/type-utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.74.0
       eslint: 10.16.0(supports-color@11.0.0)
       ignore: 7.0.17
       natural-compare: 1.4.0
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)':
+  '@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.74.0
       '@typescript-eslint/types': 8.74.0
-      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.74.0
       debug: 4.4.3(supports-color@11.0.0)
       eslint: 10.16.0(supports-color@11.0.0)
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -10580,6 +10585,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@typescript-eslint/project-service@8.74.0(supports-color@11.0.0)(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.74.0
+      debug: 4.4.3(supports-color@11.0.0)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
   '@typescript-eslint/scope-manager@8.74.0':
     dependencies:
       '@typescript-eslint/types': 8.74.0
@@ -10589,15 +10603,19 @@ snapshots:
     dependencies:
       typescript: 5.9.3
 
-  '@typescript-eslint/type-utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)':
+  '@typescript-eslint/tsconfig-utils@8.74.0(typescript@6.0.3)':
+    dependencies:
+      typescript: 6.0.3
+
+  '@typescript-eslint/type-utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/types': 8.74.0
-      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       debug: 4.4.3(supports-color@11.0.0)
       eslint: 10.16.0(supports-color@11.0.0)
-      ts-api-utils: 2.5.0(typescript@5.9.3)
-      typescript: 5.9.3
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -10619,14 +10637,29 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)':
+  '@typescript-eslint/typescript-estree@8.74.0(supports-color@11.0.0)(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/project-service': 8.74.0(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/visitor-keys': 8.74.0
+      debug: 4.4.3(supports-color@11.0.0)
+      minimatch: 11.0.10
+      semver: 7.8.6
+      tinyglobby: 0.2.17
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@11.0.0))
       '@typescript-eslint/scope-manager': 8.74.0
       '@typescript-eslint/types': 8.74.0
-      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@6.0.3)
       eslint: 10.16.0(supports-color@11.0.0)
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -10718,7 +10751,7 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vue-macros/common@3.1.4(vue@3.5.47(typescript@5.9.3))':
+  '@vue-macros/common@3.1.4(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@vue/compiler-sfc': 3.5.47
       ast-kit: 2.2.0
@@ -10726,7 +10759,7 @@ snapshots:
       magic-string-ast: 1.0.3
       unplugin-utils: 0.3.2
     optionalDependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
 
   '@vue/babel-helper-vue-jsx-merge-props@1.4.0': {}
 
@@ -10757,7 +10790,7 @@ snapshots:
       lodash.kebabcase: 4.1.1
       svg-tags: 1.0.0
 
-  '@vue/babel-preset-app@5.0.9(@babel/core@7.22.11(supports-color@11.0.0))(core-js@3.51.0)(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))':
+  '@vue/babel-preset-app@5.0.9(@babel/core@7.22.11(supports-color@11.0.0))(core-js@3.51.0)(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@babel/core': 7.22.11(supports-color@11.0.0)
       '@babel/helper-compilation-targets': 7.22.10
@@ -10770,17 +10803,17 @@ snapshots:
       '@babel/preset-env': 7.22.14(@babel/core@7.22.11(supports-color@11.0.0))(supports-color@11.0.0)
       '@babel/runtime': 7.22.11
       '@vue/babel-plugin-jsx': 1.1.5(@babel/core@7.22.11(supports-color@11.0.0))(supports-color@11.0.0)
-      '@vue/babel-preset-jsx': 1.4.0(@babel/core@7.22.11(supports-color@11.0.0))(vue@3.5.47(typescript@5.9.3))
+      '@vue/babel-preset-jsx': 1.4.0(@babel/core@7.22.11(supports-color@11.0.0))(vue@3.5.47(typescript@6.0.3))
       babel-plugin-dynamic-import-node: 2.3.3
       core-js-compat: 3.32.1
       semver: 7.5.4
     optionalDependencies:
       core-js: 3.51.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@vue/babel-preset-jsx@1.4.0(@babel/core@7.22.11(supports-color@11.0.0))(vue@3.5.47(typescript@5.9.3))':
+  '@vue/babel-preset-jsx@1.4.0(@babel/core@7.22.11(supports-color@11.0.0))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@babel/core': 7.22.11(supports-color@11.0.0)
       '@vue/babel-helper-vue-jsx-merge-props': 1.4.0
@@ -10792,7 +10825,7 @@ snapshots:
       '@vue/babel-sugar-v-model': 1.4.0(@babel/core@7.22.11(supports-color@11.0.0))
       '@vue/babel-sugar-v-on': 1.4.0(@babel/core@7.22.11(supports-color@11.0.0))
     optionalDependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
 
   '@vue/babel-sugar-composition-api-inject-h@1.4.0(@babel/core@7.22.11(supports-color@11.0.0))':
     dependencies:
@@ -10833,11 +10866,11 @@ snapshots:
 
   '@vue/cli-overlay@5.0.9': {}
 
-  '@vue/cli-plugin-babel@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))(core-js@3.51.0)(esbuild@0.28.1)(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))':
+  '@vue/cli-plugin-babel@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))(core-js@3.51.0)(esbuild@0.28.1)(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@babel/core': 7.22.11(supports-color@11.0.0)
-      '@vue/babel-preset-app': 5.0.9(@babel/core@7.22.11(supports-color@11.0.0))(core-js@3.51.0)(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))
-      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)
+      '@vue/babel-preset-app': 5.0.9(@babel/core@7.22.11(supports-color@11.0.0))(core-js@3.51.0)(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))
+      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)
       '@vue/cli-shared-utils': 5.0.9
       babel-loader: 8.3.0(@babel/core@7.22.11(supports-color@11.0.0))(webpack@5.88.2(esbuild@0.28.1))
       thread-loader: 3.0.4(webpack@5.88.2(esbuild@0.28.1))
@@ -10852,9 +10885,9 @@ snapshots:
       - vue
       - webpack-cli
 
-  '@vue/cli-plugin-pwa@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(supports-color@11.0.0)':
+  '@vue/cli-plugin-pwa@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(supports-color@11.0.0)':
     dependencies:
-      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)
+      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)
       '@vue/cli-shared-utils': 5.0.9
       html-webpack-plugin: 5.5.3(webpack@5.88.2(esbuild@0.28.1))
       webpack: 5.88.2(esbuild@0.28.1)
@@ -10868,26 +10901,26 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@vue/cli-plugin-router@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))':
+  '@vue/cli-plugin-router@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))':
     dependencies:
-      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)
+      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)
       '@vue/cli-shared-utils': 5.0.9
     transitivePeerDependencies:
       - encoding
 
-  '@vue/cli-plugin-typescript@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))':
+  '@vue/cli-plugin-typescript@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))(esbuild@0.28.1)(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@babel/core': 7.22.11(supports-color@11.0.0)
       '@types/webpack-env': 1.18.8
-      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)
+      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)
       '@vue/cli-shared-utils': 5.0.9
       babel-loader: 8.3.0(@babel/core@7.22.11(supports-color@11.0.0))(webpack@5.88.2(esbuild@0.28.1))
-      fork-ts-checker-webpack-plugin: 6.5.3(eslint@10.16.0(supports-color@11.0.0))(typescript@5.9.3)(webpack@5.88.2(esbuild@0.28.1))
+      fork-ts-checker-webpack-plugin: 6.5.3(eslint@10.16.0(supports-color@11.0.0))(typescript@6.0.3)(webpack@5.88.2(esbuild@0.28.1))
       globby: 11.1.0
       thread-loader: 3.0.4(webpack@5.88.2(esbuild@0.28.1))
-      ts-loader: 9.4.4(typescript@5.9.3)(webpack@5.88.2(esbuild@0.28.1))
-      typescript: 5.9.3
-      vue: 3.5.47(typescript@5.9.3)
+      ts-loader: 9.4.4(typescript@6.0.3)(webpack@5.88.2(esbuild@0.28.1))
+      typescript: 6.0.3
+      vue: 3.5.47(typescript@6.0.3)
       webpack: 5.88.2(esbuild@0.28.1)
     transitivePeerDependencies:
       - '@swc/core'
@@ -10898,19 +10931,19 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@vue/cli-plugin-vuex@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))':
+  '@vue/cli-plugin-vuex@5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))':
     dependencies:
-      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)
+      '@vue/cli-service': 5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)
 
-  '@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3)':
+  '@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3)':
     dependencies:
       '@babel/helper-compilation-targets': 7.22.10
       '@soda/friendly-errors-webpack-plugin': 1.8.1(webpack@5.88.2(esbuild@0.28.1))
       '@soda/get-current-script': 1.0.2
       '@types/minimist': 1.2.2
       '@vue/cli-overlay': 5.0.9
-      '@vue/cli-plugin-router': 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))
-      '@vue/cli-plugin-vuex': 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@5.9.3))(webpack-sources@3.2.3))
+      '@vue/cli-plugin-router': 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))
+      '@vue/cli-plugin-vuex': 5.0.9(@vue/cli-service@5.0.9(@vue/compiler-sfc@3.5.47)(clean-css@5.3.2)(csso@4.2.0)(ejs@3.1.9)(esbuild@0.28.1)(lodash@4.17.21)(prettier@3.10.2)(sass-loader@17.1.1(sass@1.108.2)(webpack@5.88.2(esbuild@0.28.1)))(supports-color@11.0.0)(vue@3.5.47(typescript@6.0.3))(webpack-sources@3.2.3))
       '@vue/cli-shared-utils': 5.0.9
       '@vue/component-compiler-utils': 3.3.0(ejs@3.1.9)(lodash@4.17.21)
       '@vue/vue-loader-v15': vue-loader@15.10.2(@vue/compiler-sfc@3.5.47)(css-loader@6.8.1(webpack@5.88.2(esbuild@0.28.1)))(ejs@3.1.9)(lodash@4.17.21)(prettier@3.10.2)(webpack@5.88.2(esbuild@0.28.1))
@@ -10950,7 +10983,7 @@ snapshots:
       ssri: 8.0.1
       terser-webpack-plugin: 5.3.9(esbuild@0.28.1)(webpack@5.88.2(esbuild@0.28.1))
       thread-loader: 3.0.4(webpack@5.88.2(esbuild@0.28.1))
-      vue-loader: 17.2.2(@vue/compiler-sfc@3.5.47)(vue@3.5.47(typescript@5.9.3))(webpack@5.88.2(esbuild@0.28.1))
+      vue-loader: 17.2.2(@vue/compiler-sfc@3.5.47)(vue@3.5.47(typescript@6.0.3))(webpack@5.88.2(esbuild@0.28.1))
       vue-style-loader: 4.1.3
       webpack: 5.88.2(esbuild@0.28.1)
       webpack-bundle-analyzer: 4.9.1
@@ -11160,16 +11193,16 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
-  '@vue/eslint-config-typescript@14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)':
+  '@vue/eslint-config-typescript@14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       eslint: 10.16.0(supports-color@11.0.0)
-      eslint-plugin-vue: 10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))
+      eslint-plugin-vue: 10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))
       fast-glob: 3.3.3
-      typescript-eslint: 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      typescript-eslint: 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       vue-eslint-parser: 10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -12750,31 +12783,31 @@ snapshots:
     dependencies:
       eslint: 10.16.0(supports-color@11.0.0)
 
-  eslint-import-context@0.2.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(unrs-resolver@1.13.0):
+  eslint-import-context@0.2.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(unrs-resolver@1.13.0):
     dependencies:
       get-tsconfig: 4.14.6
       stable-hash-x: 0.2.0
     optionalDependencies:
-      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       unrs-resolver: 1.13.0
 
-  eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0):
+  eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0):
     dependencies:
       debug: 4.4.3(supports-color@11.0.0)
       eslint: 10.16.0(supports-color@11.0.0)
-      eslint-import-context: 0.2.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(unrs-resolver@1.13.0)
+      eslint-import-context: 0.2.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(unrs-resolver@1.13.0)
       get-tsconfig: 4.14.6
       is-bun-module: 2.0.0
       stable-hash-x: 0.2.0
       tinyglobby: 0.2.17
       unrs-resolver: 1.13.0
     optionalDependencies:
-      eslint-plugin-import-x: 4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
+      eslint-plugin-import-x: 4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
     transitivePeerDependencies:
       - '@typescript-eslint/utils'
       - supports-color
 
-  eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0):
+  eslint-plugin-import-x@4.19.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0):
     dependencies:
       '@typescript-eslint/types': 8.74.0
       cjs-module-lexer: 2.3.0
@@ -12782,19 +12815,19 @@ snapshots:
       debug: 4.4.3(supports-color@11.0.0)
       es-module-lexer: 3.0.5
       eslint: 10.16.0(supports-color@11.0.0)
-      eslint-import-context: 0.2.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(unrs-resolver@1.13.0)
+      eslint-import-context: 0.2.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(unrs-resolver@1.13.0)
       is-glob: 4.0.3
       minimatch: 11.0.10
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)):
+  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@11.0.0))
       eslint: 10.16.0(supports-color@11.0.0)
@@ -12805,7 +12838,7 @@ snapshots:
       vue-eslint-parser: 10.5.1(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)
       xml-name-validator: 5.0.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
 
   eslint-scope@5.1.1:
     dependencies:
@@ -13227,7 +13260,7 @@ snapshots:
     dependencies:
       is-callable: 1.2.7
 
-  fork-ts-checker-webpack-plugin@6.5.3(eslint@10.16.0(supports-color@11.0.0))(typescript@5.9.3)(webpack@5.88.2(esbuild@0.28.1)):
+  fork-ts-checker-webpack-plugin@6.5.3(eslint@10.16.0(supports-color@11.0.0))(typescript@6.0.3)(webpack@5.88.2(esbuild@0.28.1)):
     dependencies:
       '@babel/code-frame': 7.22.13
       '@types/json-schema': 7.0.12
@@ -13242,7 +13275,7 @@ snapshots:
       schema-utils: 2.7.0
       semver: 7.5.4
       tapable: 1.1.3
-      typescript: 5.9.3
+      typescript: 6.0.3
       webpack: 5.88.2(esbuild@0.28.1)
     optionalDependencies:
       eslint: 10.16.0(supports-color@11.0.0)
@@ -16486,13 +16519,17 @@ snapshots:
     dependencies:
       typescript: 5.9.3
 
-  ts-loader@9.4.4(typescript@5.9.3)(webpack@5.88.2(esbuild@0.28.1)):
+  ts-api-utils@2.5.0(typescript@6.0.3):
+    dependencies:
+      typescript: 6.0.3
+
+  ts-loader@9.4.4(typescript@6.0.3)(webpack@5.88.2(esbuild@0.28.1)):
     dependencies:
       chalk: 4.1.2
       enhanced-resolve: 5.15.0
       micromatch: 4.0.5
       semver: 7.5.4
-      typescript: 5.9.3
+      typescript: 6.0.3
       webpack: 5.88.2(esbuild@0.28.1)
 
   ts-node@10.9.1(@types/node@20.5.8)(typescript@5.9.3):
@@ -16589,19 +16626,21 @@ snapshots:
       possible-typed-array-names: 1.1.0
       reflect.getprototypeof: 1.0.10
 
-  typescript-eslint@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3):
+  typescript-eslint@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
-      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
-      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/typescript-estree': 8.74.0(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       eslint: 10.16.0(supports-color@11.0.0)
-      typescript: 5.9.3
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
 
   typescript@5.9.3: {}
+
+  typescript@6.0.3: {}
 
   ufo@1.6.4: {}
 
@@ -16757,9 +16796,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-gtag@2.1.2(vue@3.5.47(typescript@5.9.3)):
+  vue-gtag@2.1.2(vue@3.5.47(typescript@6.0.3)):
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
 
   vue-hot-reload-api@2.3.4: {}
 
@@ -16830,7 +16869,7 @@ snapshots:
       - walrus
       - whiskers
 
-  vue-loader@17.2.2(@vue/compiler-sfc@3.5.47)(vue@3.5.47(typescript@5.9.3))(webpack@5.88.2(esbuild@0.28.1)):
+  vue-loader@17.2.2(@vue/compiler-sfc@3.5.47)(vue@3.5.47(typescript@6.0.3))(webpack@5.88.2(esbuild@0.28.1)):
     dependencies:
       chalk: 4.1.2
       hash-sum: 2.0.0
@@ -16838,11 +16877,11 @@ snapshots:
       webpack: 5.88.2(esbuild@0.28.1)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.47
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
 
-  vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.1)(rollup@2.79.1)(vue@3.5.47(typescript@5.9.3))(webpack@5.88.2(esbuild@0.28.1)):
+  vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.1)(rollup@2.79.1)(vue@3.5.47(typescript@6.0.3))(webpack@5.88.2(esbuild@0.28.1)):
     dependencies:
-      '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@5.9.3))
+      '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
       ast-walker-scope: 0.10.0
       chokidar: 6.0.0
@@ -16858,7 +16897,7 @@ snapshots:
       tinyglobby: 0.2.17
       unplugin: 3.7.0(esbuild@0.28.1)(rollup@2.79.1)(webpack@5.88.2(esbuild@0.28.1))
       unplugin-utils: 0.3.2
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.47
     transitivePeerDependencies:
@@ -16879,7 +16918,7 @@ snapshots:
 
   vue-template-es2015-compiler@1.9.1: {}
 
-  vue@3.5.47(typescript@5.9.3):
+  vue@3.5.47(typescript@6.0.3):
     dependencies:
       '@vue/compiler-dom': 3.5.47
       '@vue/compiler-sfc': 3.5.47
@@ -16887,12 +16926,12 @@ snapshots:
       '@vue/server-renderer': 3.5.47
       '@vue/shared': 3.5.47
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
 
-  vuex@4.1.0(vue@3.5.47(typescript@5.9.3)):
+  vuex@4.1.0(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vue/devtools-api': 6.5.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.47(typescript@6.0.3)
 
   watchpack@2.4.0:
     dependencies:

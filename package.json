@@ -54,7 +54,7 @@
     "stylelint-config-standard-scss": "18.0.0",
     "stylelint-order": "9.0.0",
     "tsconfig-paths-webpack-plugin": "4.2.0",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "vue-eslint-parser": "10.5.1"
   }
 }
