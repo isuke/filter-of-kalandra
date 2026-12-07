@@ -15,11 +15,11 @@ run = "vue-cli-service build"
 
 [tasks."lint:es"]
 description = "Lint scripts with ESLint"
-run = "vue-cli-service lint --no-fix"
+run = "eslint ."
 
 [tasks."lint:es:fix"]
 description = "Lint and fix scripts with ESLint"
-run = "vue-cli-service lint"
+run = "eslint --fix ."
 
 [tasks."lint:style"]
 description = "Lint styles with Stylelint"

@@ -1,4 +1,4 @@
-import { version, getObject, compile } from "advanced-poe-filter" // eslint-disable-line import/named -- TODO: fix advanced-poe-filter
+import { version, getObject, compile } from "advanced-poe-filter" // eslint-disable-line import-x/named -- TODO: fix advanced-poe-filter
 
 console.info(`load: Advanced PoE Filter (Ver: ${version})`)
 
