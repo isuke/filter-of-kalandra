@@ -50,6 +50,23 @@ import(/* webpackChunkName: "monaco" */ "monaco-editor").then((monaco) => {
     "Replica",
     "ArchnemesisMod",
     "HasCruciblePassiveTree",
+    "WaystoneTier",
+    "AlternateQuality",
+    "AlwaysShow",
+    "ElderItem",
+    "Exceptional",
+    "Fated",
+    "Foulborn",
+    "HasVaalUniqueMod",
+    "Imbued",
+    "IsVaalUnique",
+    "MemoryStrands",
+    "MirageMap",
+    "ShaperItem",
+    "TwiceCorrupted",
+    "UnidentifiedItemTier",
+    "Vestigial",
+    "ZanaMemory",
   ]
   const actionTextKeywords: advancedPoeFilterParser.Action[] = ["SetBorderColor", "SetTextColor", "SetBackgroundColor", "SetFontSize"]
   const actionEffectKeywords: advancedPoeFilterParser.Action[] = [
