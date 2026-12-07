@@ -40,7 +40,7 @@ const clearAllModalElement = ref<InstanceType<typeof SimpleModal>>()
   display: grid;
   grid-template-rows: auto auto auto auto;
   grid-template-columns: 1fr 2fr;
-  grid-gap: var(--space-size-m);
+  gap: var(--space-size-m);
   align-items: end;
   padding: var(--space-size-xl) var(--space-size-l);
   color: $night-ft-color;

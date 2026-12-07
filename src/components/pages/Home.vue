@@ -191,8 +191,7 @@ const version = process.env.VUE_APP_VERSION
       grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
       grid-auto-rows: max-content;
       grid-auto-flow: row;
-      row-gap: var(--space-size-xl);
-      column-gap: var(--space-size-l);
+      gap: var(--space-size-xl) var(--space-size-l);
 
       > .item {
         position: relative;

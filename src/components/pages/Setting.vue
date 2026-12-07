@@ -41,7 +41,7 @@ const uid = getCurrentInstance()?.uid
   > .form {
     display: grid;
     grid-template-columns: max-content 1fr;
-    grid-gap: var(--space-size-m);
+    gap: var(--space-size-m);
     align-items: center;
 
     > .label {
