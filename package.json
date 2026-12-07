@@ -45,7 +45,7 @@
     "netlify-cli": "27.23.0",
     "postcss-html": "2.0.1",
     "prettier": "3.10.2",
-    "sass": "1.77.6",
+    "sass": "1.108.2",
     "sass-loader": "17.1.1",
     "stylelint": "15.10.3",
     "stylelint-config-recess-order": "4.6.0",
