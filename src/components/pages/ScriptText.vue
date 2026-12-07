@@ -123,9 +123,9 @@ $my-sub-header-z-index: $base-z-index + 20;
       align-items: center;
 
       > .button {
-        @include button-fill;
-
         margin-right: var(--space-size-s);
+
+        @include button-fill;
       }
     }
   }

@@ -1,3 +1,5 @@
+@use "../variables" as *;
+
 :root {
   --unit: 16px;
   --ft-size-xxl: calc(var(--unit) * 3.25);

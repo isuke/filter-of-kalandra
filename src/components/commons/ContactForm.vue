@@ -122,9 +122,9 @@ const submit = () => {
     }
 
     > .button {
-      @include button-fill;
-
       grid-column: span 2;
+
+      @include button-fill;
     }
   }
 }

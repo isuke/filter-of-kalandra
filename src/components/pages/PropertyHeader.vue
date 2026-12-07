@@ -64,9 +64,9 @@ const importJson = async () => {
     align-items: center;
 
     > .button {
-      @include button-fill;
-
       margin-right: var(--space-size-s);
+
+      @include button-fill;
 
       &.importjson {
         &::after {

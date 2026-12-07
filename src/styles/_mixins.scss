@@ -1,6 +1,6 @@
-@import "./mixins/button";
-@import "./mixins/card";
-@import "./mixins/form";
-@import "./mixins/shadow";
-@import "./mixins/typography";
-@import "./mixins/utils";
+@forward "./mixins/button";
+@forward "./mixins/card";
+@forward "./mixins/form";
+@forward "./mixins/shadow";
+@forward "./mixins/typography";
+@forward "./mixins/utils";

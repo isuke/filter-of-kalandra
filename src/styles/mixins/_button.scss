@@ -1,5 +1,6 @@
 @use "sass:color";
-@import "./shadow";
+@use "../variables" as *;
+@use "./shadow" as *;
 
 @mixin button-base() {
   padding: 1em 1.5em;

@@ -14,8 +14,8 @@ module.exports = defineConfig({
     loaderOptions: {
       sass: {
         additionalData: `
-          @import "@/styles/_variables.scss";
-          @import "@/styles/_mixins.scss";
+          @use "@/styles/_variables.scss" as *;
+          @use "@/styles/_mixins.scss" as *;
         `,
       },
     },

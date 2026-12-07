@@ -178,9 +178,9 @@ const exportAll = () => {
     align-items: center;
 
     > .button {
-      @include button-fill;
-
       margin-left: var(--space-size-m);
+
+      @include button-fill;
 
       &.import {
         &::after {

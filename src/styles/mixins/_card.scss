@@ -1,4 +1,5 @@
-@import "./shadow";
+@use "../variables" as *;
+@use "./shadow" as *;
 
 @mixin card() {
   padding: var(--space-size-s);
